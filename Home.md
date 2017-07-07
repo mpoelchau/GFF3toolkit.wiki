@@ -1,7 +1,7 @@
 ### GFF3toolkit - Python programs for processing GFF3 files
 
 + Current functions
-    - [Detection of GFF3 format errors](wiki/Detection-of-GFF3-format-errors)
+    - [gff-QC.py documentation](wiki/Detection-of-GFF3-format-errors)
     - Merge two GFF3 files ([Merge phase](wiki/Merge-phase))
     - Sort a GFF3 file
     - Generate biological sequences from a GFF3 file
