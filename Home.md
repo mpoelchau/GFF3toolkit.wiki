@@ -2,7 +2,7 @@
 
 + Current functions
     - [gff-QC.py documentation](wiki/Detection-of-GFF3-format-errors)
-    - Merge two GFF3 files ([Merge phase](wiki/Merge-phase))
+    - [gff3-merge.py documentation](wiki/merge-two-gff3-files))
     - Sort a GFF3 file
     - Generate biological sequences from a GFF3 file
 
