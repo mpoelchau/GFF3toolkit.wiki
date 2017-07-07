@@ -1,3 +1,6 @@
+## Q: When running one of the GFF3-toolkit programs, the program fails with a stack trace error. 
+We are working on having each program output error messages with the input file line number. In the meantime, send us your input file and we can help figure out what the problem is. 
+
 ## Q: What are the licensing terms for this project?
 This software/database is a "United States Government Work" under the terms of the United States Copyright Act. It was written as part of the author's official duties as a United States Government employee and thus cannot be copyrighted. This software/database is freely available to the public for use. The National Agriculture Library and the U.S. Government have not placed any restriction on its use or reproduction. (Please see [LICENCE.md](https://github.com/NAL-i5K/GFF3toolkit/blob/master/LICENCE.md))
 
