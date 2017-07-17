@@ -32,7 +32,7 @@ The error category 'Inter-model' collects formatting errors that can be found by
 |Error_Code|Error_Tag|Note|
 |:------|:------|:-----|
 |Emr0001|Duplicate transcript found|Done|
-|Emr0002|Incorrectly split gene parent?|**_TBA_**|
+|Emr0002|Incorrectly split gene parent?|Done|
 |Emr0003|Duplicate ID|Done|
 
 ### Single feature (Esf)
@@ -42,7 +42,7 @@ The error category 'Single Feature' collects formatting errors that can be found
 |:------|:------|:-----|
 |Esf0001|Feature type may need to be changed to pseudogene|Done|
 |Esf0002|Start/Stop is not a valid 1-based integer coordinate|Done|
-|Esf0003|strand information missing|**_TBA_**|
+|Esf0003|strand information missing|Done|
 |Esf0004|Seqid not found in any ##sequence-region|Done|
 |Esf0005|Start is less than the ##sequence-region start|Done|
 |Esf0006|End is greater than the ##sequence-region end|Done|
