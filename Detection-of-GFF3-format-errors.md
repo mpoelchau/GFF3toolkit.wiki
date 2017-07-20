@@ -1,6 +1,6 @@
 ## Background
 
-The GFF3 format is flexible and easy to use for most biologists, but this flexibility also allows many errors to be introduced. This QC program aims to detect over 50 types of formatting errors.
+The GFF3 format is flexible and easy to use for most biologists, but this flexibility also allows many errors to be introduced. This QC program aims to detect over 50 types of formatting errors. Please note that the program suite now works best for protein-coding genes in ['canonical' Sequence ontology style](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md), but we will add new functionality for non-coding features in the near future. 
 
 Errors are detected by reviewing three types of feature sets in a GFF3 file, and thus are grouped into three categories (Error category – feature type):
 * Intra-model errors (Ema) – multiple features within a model
